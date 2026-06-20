@@ -3,3 +3,6 @@ node_modules/
 
 # Sveltekit cache directory
 .svelte-kit/
+
+# Build Outputs
+target/
